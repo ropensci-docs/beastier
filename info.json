@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "095f29e5c6df366cdb69a00d48da0c80697e21cf",
+    "author": "Claude <noreply@anthropic.com>",
+    "time": "2026-12-21T08:13:50Z",
+    "files": 5,
+    "merge": false,
+    "message": "Reach 100% code coverage\n\n- Test BEAST2 failing and BEAST2 not creating a state file,\n  using a fake BEAST2\n- Test detecting files and empty folders in the beastier folder\n- Test an existing screenlog file and the Windows executable\n  in continue_beast2\n- Remove an unreachable line from check_empty_beastier_folder\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+  },
+  "repo": "https://github.com/ropensci/beastier",
+  "pkg": "beastier",
+  "time": "2026-12-21T09:17:16Z"
+}
