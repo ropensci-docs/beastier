@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "c61933ac54a4955deb5fe32c735df073faba9630",
+    "author": "Claude <noreply@anthropic.com>",
+    "time": "2027-01-02T09:48:34Z",
+    "files": 7,
+    "merge": false,
+    "message": "Create a Docker image and upload it to Docker Hub\n\n- The image has beastier, beastierinstall and BEAST2 installed\n- GitHub Actions builds the image, does a BEAST2 run in it\n  and uploads it to Docker Hub\n- This works on requirement R3.1\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
+  },
+  "repo": "https://github.com/ropensci/beastier",
+  "pkg": "beastier",
+  "time": "2027-01-02T11:23:28Z"
+}
